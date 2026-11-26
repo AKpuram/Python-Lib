@@ -1,0 +1,383 @@
+Pandas Practice
+
+Use this dataset for most of the exercises.
+
+
+python
+import pandas as pd
+
+data = {
+    "Name": ["Ram", "Sita", "John", "Ravi", "Priya",
+             "Anu", "Kiran", "Mohan", "Divya", "Arun"],
+    "Age": [22, 25, 30, 28, 26, 24, 35, 29, 23, 32],
+    "City": ["Chennai", "Bangalore", "Hyderabad", "Delhi",
+             "Bangalore", "Chennai", "Delhi", "Hyderabad",
+             "Chennai", "Delhi"],
+    "Department": ["IT", "HR", "IT", "Sales", "HR",
+                   "IT", "Sales", "IT", "HR", "Sales"],
+    "Salary": [25000, 40000, 55000, 35000, 45000,
+               30000, 60000, 50000, 28000, 52000]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+Practice tracker
+Your task checklist
+Tick each task when you finish it.
+
+0/126
+
+1. Pandas basics
+
+0 of 8 completed
+
+
+1. Create a Series containing 5 numbers.
+
+2. Create a DataFrame with 3 columns: Product, Price and Quantity.
+
+3. Print the first 5 rows.
+
+4. Print the last 3 rows.
+
+5. Find the number of rows and columns.
+
+6. Display column names and data types.
+
+7. Display summary statistics.
+
+8. Display the total number of cells.
+
+2. Reading and writing files
+
+0 of 7 completed
+
+
+1. Save df to employees.csv without the index.
+
+2. Read employees.csv back into a DataFrame.
+
+3. Save the data to employees.xlsx.
+
+4. Read the Excel file.
+
+5. Save the data as JSON.
+
+6. Read the JSON file.
+
+7. Print df.info() after loading a file.
+
+3. Selecting rows and columns
+
+0 of 8 completed
+
+
+1. Select only the Name column.
+
+2. Select Name, Age and Salary.
+
+3. Display the first row using iloc.
+
+4. Display the row with index label 5 using loc.
+
+5. Get the value in the first row and Salary column.
+
+6. Select the first 4 rows.
+
+7. Select the first 3 columns.
+
+8. Select rows 2 through 6 and only Name and City.
+
+4. Filtering data
+
+0 of 8 completed
+
+
+1. Find employees older than 25.
+
+2. Find employees living in Delhi.
+
+3. Find employees earning at least 40000.
+
+4. Find employees older than 25 AND earning above 40000.
+
+5. Find employees younger than 25 OR earning above 50000.
+
+6. Find employees from Chennai or Delhi.
+
+7. Exclude employees from Bangalore.
+
+8. Use query() to find employees with Age >= 30.
+
+5. Add, update and delete
+
+0 of 7 completed
+
+
+1. Add a Bonus column equal to 5% of Salary.
+
+2. Increase everyone's salary by 3000.
+
+3. Add a Status column: High if Salary >= 40000, otherwise Low.
+
+4. Rename Name to EmployeeName.
+
+5. Delete the Bonus column.
+
+6. Delete rows with index labels 0 and 3.
+
+7. Create a column AnnualSalary equal to Salary multiplied by 12.
+
+6. Missing values
+
+0 of 9 completed
+
+
+1. Create a copy of df and set some Age values to missing.
+
+2. Count missing values in each column.
+
+3. Count missing values in the entire DataFrame.
+
+4. Remove rows containing missing values.
+
+5. Remove columns containing missing values.
+
+6. Replace missing Salary values with 0.
+
+7. Replace missing Age values with the mean Age.
+
+8. Fill missing City values with Unknown.
+
+9. Try forward-fill and backward-fill on a small dataset.
+
+7. Sorting
+
+0 of 6 completed
+
+
+1. Sort employees by Salary ascending.
+
+2. Sort employees by Salary descending.
+
+3. Sort by Department and then Salary descending.
+
+4. Sort by Age ascending.
+
+5. Sort the DataFrame by index.
+
+6. Display the 3 highest-paid employees.
+
+8. GroupBy and aggregation
+
+0 of 7 completed
+
+
+1. Find average Salary by Department.
+
+2. Find total Salary by Department.
+
+3. Count employees in each Department.
+
+4. Find minimum and maximum Salary per Department.
+
+5. Calculate mean, sum, count and max Salary by Department.
+
+6. Find average Age and total Salary by Department.
+
+7. Find which Department has the highest average Salary.
+
+9. Apply and string methods
+
+0 of 8 completed
+
+
+1. Convert all names to lowercase.
+
+2. Convert all names to uppercase.
+
+3. Remove extra spaces from names after adding whitespace to one name.
+
+4. Find names containing the letter a, ignoring case.
+
+5. Replace the name John with Jonathan.
+
+6. Use apply() to increase Salary by 10%.
+
+7. Convert Salary to numeric using to_numeric().
+
+8. Select all numeric columns using select_dtypes().
+
+10. Duplicates
+
+0 of 6 completed
+
+
+1. Create a new DataFrame with duplicate employee rows.
+
+2. Identify duplicate rows.
+
+3. Count duplicate rows.
+
+4. Remove all duplicate rows.
+
+5. Remove duplicates based only on Name.
+
+6. Keep the last occurrence of each duplicate Name.
+
+11. Merge, join and concat
+
+0 of 7 completed
+
+
+1. Create a Department DataFrame containing DeptID and Department.
+
+2. Create an employee DataFrame containing Name and DeptID.
+
+3. Merge the DataFrames using DeptID.
+
+4. Try inner, left, right and outer merges.
+
+5. Concatenate two employee DataFrames row-wise.
+
+6. Concatenate two DataFrames column-wise.
+
+7. Create two DataFrames with indexes and combine them using join().
+
+12. Pivot and reshape
+
+0 of 5 completed
+
+
+1. Create a pivot table showing average Salary by Department.
+
+2. Create a pivot table showing total Salary by City.
+
+3. Use melt() to reshape Name, Age and Salary into long format.
+
+4. Use pivot() to reshape a dataset with unique Name and Year combinations.
+
+5. Compare pivot() with pivot_table().
+
+13. Date and time
+
+0 of 7 completed
+
+
+1. Create a DataFrame with 10 date strings.
+
+2. Convert the date column using to_datetime().
+
+3. Extract Year, Month and Day.
+
+4. Extract the weekday name.
+
+5. Filter records between January and June 2026.
+
+6. Set the date column as the index.
+
+7. Calculate monthly sales totals using resample('ME').
+
+14. Statistics
+
+0 of 9 completed
+
+
+1. Calculate total Salary.
+
+2. Calculate mean and median Salary.
+
+3. Find the most common Salary.
+
+4. Find minimum and maximum Salary.
+
+5. Calculate standard deviation and variance.
+
+6. Find the 75th percentile of Salary.
+
+7. Count employees per City.
+
+8. Find the number of unique Cities.
+
+9. Calculate correlations between numeric columns.
+
+15. Other useful methods
+
+0 of 14 completed
+
+
+1. Use unique() to list Departments.
+
+2. Use value_counts() to count Departments.
+
+3. Use replace() to change Sales to Marketing in a copy.
+
+4. Use where() to retain Salary values >= 40000 and replace the others with missing values.
+
+5. Use mask() to replace salaries below 30000 with 0.
+
+6. Use clip() to limit salaries between 30000 and 50000.
+
+7. Use reset_index() and set_index().
+
+8. Use assign() to create a new SalaryWithBonus column.
+
+9. Use rank() to rank employees by Salary.
+
+10. Use diff() and shift() on an ordered Salary column.
+
+11. Calculate cumulative Salary with cumsum().
+
+12. Calculate a 3-row rolling average with rolling().
+
+13. Use explode() on a DataFrame containing lists of skills.
+
+14. Use pipe() to pass a DataFrame through a custom function.
+
+16. Mini-project
+
+0 of 10 completed
+
+
+1. Create an employee DataFrame with at least 15 records.
+
+2. Add a 10% bonus column.
+
+3. Find employees earning more than 40000.
+
+4. Find average salary by Department.
+
+5. Find the highest-paid employee.
+
+6. Count employees by City.
+
+7. Identify and remove duplicate rows.
+
+8. Handle missing values.
+
+9. Sort employees by Salary descending.
+
+10. Save the final results to CSV and Excel.
+Bonus: 10 interview-style challenges
+Try these without looking at examples.
+
+Find the second-highest salary.
+
+Find the highest-paid employee in each department.
+
+Find employees whose salary is above the overall average salary.
+
+Find the department with the largest number of employees.
+
+Find duplicate names in the dataset.
+
+Find the top 2 highest-paid employees in each department.
+
+Calculate each employee's percentage of the total salary expense.
+
+Find cities whose average salary is above 40000.
+
+Create a salary category: Low (below 30000), Medium (30000–45000), High (above 45000).
+
+Produce a department report with employee count, average salary, maximum salary and total salary.
